@@ -1,0 +1,17 @@
+{
+  "name": "sal-cold-email-deliverability-copy",
+  "displayName": "High-Deliverability Cold Email Infrastructure and Relevant Outreach Copy (Hạ tầng Cold Email vào hộp thư chính và nội dung tiếp cận đúng ngữ cảnh)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-cold-email-deliverability-copy",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Deliverability Cold Email Infrastructure and Relevant Outreach Copy | Hạ tầng Cold Email vào hộp thư chính và nội dung tiếp cận đúng ngữ cảnh - Cấu hình hạ tầng gửi cold email",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-cold-email-deliverability-copy (Hạ tầng Cold Email vào hộp thư chính và nội dung tiếp cận đúng ngữ cảnh) to my current task",
+    "Validate inputs and checklist for sal-cold-email-deliverability-copy"
+  ]
+}
